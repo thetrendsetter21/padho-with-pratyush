@@ -1,0 +1,44 @@
+Result by Bad Prompting:
+Sure! I’ll give you a quick “issue taxonomy” that covers most common laptop problems. Once you tell me what’s actually happening, I’ll point you to the most likely category (and a few next‑steps).
+
+| **Issue Category** | **Typical Symptoms** | **Possible Causes** |
+|-------------------|----------------------|--------------------|
+| **Power/Charging** | Laptop won’t turn on, battery icon always “charging,” rapid battery drain | Faulty charger, damaged power port, battery failure |
+| **Boot/Startup** | Computer freezes at logo, “Blue Screen” or “Missing OS” error, no boot sequence | Corrupted OS, bad boot sector, damaged SSD/HDD |
+| **Display** | Dead pixels, screen flickers, no display at all | Loose video cable, GPU/graphics driver, faulty panel |
+| **Performance / Overheating** | System slows after a few minutes, fan running at high speed | Overheating, dust in vents, driver conflicts |
+| **Connectivity (Wi‑Fi, Bluetooth, Ethernet)** | Cannot connect to networks, intermittent drops | Disabled drivers, firmware issues, hardware faults |
+| **Keyboard / Touchpad** | Keys stuck or not registering, touchpad unresponsive | Driver issue, hardware mis‑alignment |
+| **Storage / Disk** | Slow read/write, system error “Disk not found” | Bad sectors, failing SSD/HDD |
+| **Battery Health** | Battery never charges, battery life short | Defective battery, firmware problem |
+| **Operating System** | OS crashes, updates fail, “Unknown error” messages | Corrupt OS files, incompatible drivers |
+| **Hardware (RAM, CPU, motherboard)** | Random restarts, POST beep codes, no display | Loose RAM, failing CPU, motherboard fault |
+
+---
+
+### Quick Check‑list
+1. **Power** – Plug in and see if the charging light turns on.  
+2. **Boot** – Does the screen show the manufacturer logo or a BIOS screen?  
+3. **Display** – Is the image visible, or is the screen completely black?  
+4. **Connectivity** – Do you see Wi‑Fi icons or Ethernet indicators?  
+5. **Keyboard/Touchpad** – Try typing a few keys; is the touchpad moving?  
+6. **Battery** – Check the battery icon for “charging” or “low battery.”
+
+---
+
+#### How to proceed
+- **If it’s a Power/Charging issue**: Try a different charger or power outlet.  
+- **If it’s a Boot/Startup issue**: Boot into BIOS/UEFI (usually `F2`/`DEL` during start‑up) and check that the SSD/HDD is recognized.  
+- **If it’s a Display problem**: Connect an external monitor to see if the issue is the panel.  
+- **If it’s a Connectivity issue**: Disable and re‑enable Wi‑Fi/Bluetooth, or reset the network settings.  
+- **If it’s a Hardware fault**: Run the manufacturer’s diagnostic tools (often accessible via the BIOS or a dedicated “Diagnostic” key).
+
+---
+
+Please let me know what symptoms you’re seeing (e.g., “the laptop doesn’t start at all,” “the screen is black but I hear fans,” “everything works except Wi‑Fi”), and I can narrow down the classification and give more specific troubleshooting steps! 
+
+Result by Prompt Engineering:
+1.  Technical
+2.  Sorry we can't help with other issues 
+
+See diiference between good and bad prompting
