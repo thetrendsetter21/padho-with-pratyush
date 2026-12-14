@@ -7,7 +7,10 @@ authors = [
     { name = "Ayush Gupta", email = "ayushgupta21dec@gmail.com" }
 ]
 requires-python = ">=3.15"
-dependencies = []
+dependencies = [
+    "groq>=1.7.0",
+    "python-dotenv>=1.2.4",
+]
 
 [project.scripts]
 day7 = "day7:main"
