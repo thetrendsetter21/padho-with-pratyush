@@ -1,0 +1,11 @@
+
+------------------
+STEP 1
+------------------
+Action: get_product_price("iPhone 17")
+Observation: 1000
+
+------------------
+STEP 2
+------------------
+Final Answer: The iPhone 17 costs 1000 rupees. After buying it, you will have 4000 rupees left.

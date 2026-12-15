@@ -14,7 +14,7 @@ if not my_api_key:
 client=Groq(api_key=my_api_key)
 model='openai/gpt-oss-120b'
 
-def get_product_price(product):
+def get_product_price(product): 
     if product == 'iPhone 17':
         return 1000
     elif product == "iPhone 15":
@@ -52,21 +52,19 @@ Never write:
 calculator(expression="5000 - 1000")
 Follow these rules:
 
-1. Decide what you need to do next.
+1. Decide what you need to do next by response.
 2. Call ONLY ONE tool at a time.
 3. After writing an Action, STOP immediately.
-4. Never guess or invent a tool result.
+4. Never invent a tool result.
 5. Wait until you receive an Observation.
 6. Then decide your next action.
 7. When the task is complete, give the Final Answer.
 
-Format:
+Response Format:
 
 Thought: what you need to do
 Action: tool_name(argument)
-
 When finished:
-
 Final Answer: your answer
 """
 
@@ -90,7 +88,7 @@ def run_agent(question):
         print("------------------")
 
         response = client.chat.completions.create(
-            model='openai/gpt-oss-120b',
+            model= model,
             messages=messages,
             temperature=0,
             stop=["Observation:"],
@@ -118,10 +116,7 @@ def run_agent(question):
 
             tool_input = match.group(2)
 
-            tool_input = tool_input.strip()
-
-            tool_input = tool_input.strip('"')
-
+            tool_input = tool_input.strip().strip('"').strip("'")
 
             # Run the tool
             if tool_name in tools:
